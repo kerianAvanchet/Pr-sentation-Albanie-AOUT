@@ -1,8 +1,11 @@
 ---
 marp: true
 theme: gaia
+_class: lead
 paginate: true
-footer: "UE4 — Travail collaboratif Git — CFPT — 02.12.2026"
+backgroundColor: #fff
+backgroundImage: url('https://marp.app/assets/hero-background.svg')
+footer: "UE4 — Travail collaboratif Git — CFPT — 09.12.2026"
 ---
 
 <!-- _class: lead -->
@@ -13,7 +16,7 @@ footer: "UE4 — Travail collaboratif Git — CFPT — 02.12.2026"
 
 Kerian (propriétaire) · Josué Voeffray (contributeur)
 
-02.12.2026
+09.12.2026
 
 ---
 
@@ -63,10 +66,10 @@ Pages créées par le propriétaire (Kerian) :
 
 `Html/comment-venir.html` — par Josué
 
-- **Avion** : easyJet Genève → Tirana, ~2 h
-- **Train + ferry** : Genève → Bari, puis ferry → Durrës, ~24 h
-- **Voiture** : ~1 900 km, ~21 h 30
-- **Bus** : FlixBus, ~30 à 32 h
+- **Avion** : easyJet Genève - Tirana, 2 h
+- **Train + ferry** : Genève - Bari, puis ferry - Durrës, 24 h
+- **Voiture** : 1 900 km, 21 h 30
+- **Bus** : FlixBus, 30 à 32 h
 
 ---
 
@@ -76,12 +79,10 @@ Pages créées par le propriétaire (Kerian) :
 
 `Html/hebergements.html` — par Josué
 
-1. Maritim Hotel Plaza — 5 étoiles, dès ~136 €
-2. Tirana International — 4 étoiles, ~80 à 120 €
-3. Trip'n'Hostel — auberge, dès ~10 €
-4. Camping Tirana — ~15 à 25 €
-
-Lien ajouté dans le menu pour chaque page.
+1. Maritim Hotel Plaza — 5 étoiles, dès 136 €
+2. Tirana International — 4 étoiles, 80 à 120 €
+3. Trip'n'Hostel — auberge, dès 10 €
+4. Camping Tirana — 15 à 25 €
 
 ---
 
@@ -110,7 +111,7 @@ Onglet **Commits** du dépôt `Pr-sentation-Albanie-AOUT`
 
 ## 4. Processus Git — cloner
 
-1. Kerian invite Josué : **Settings → Collaborators → Add people**
+1. Kerian invite Josué : **Settings - Collaborators - Add people**
 2. Josué accepte l'invitation (e-mail GitHub)
 3. Josué récupère le projet :
 
@@ -133,7 +134,7 @@ git push
 
 **Propriétaire (Kerian)**
 - `git pull` → vérifie les pages dans le navigateur
-- commit « Approuve … » → `git push`
+- commit « Approuve … » - `git push`
 
 ---
 
@@ -173,9 +174,5 @@ ul {
 ---
 
 <!-- _class: lead -->
-
-# Merci !
-
-Questions ?
 
 https://github.com/kerianAvanchet/Pr-sentation-Albanie-AOUT
